@@ -1,5 +1,8 @@
 # Erdős #447 — exact maximum union-free families M(n) for n<=7 (finite partial)
 
+> **Correction / citation update (2026-12-26).** Sentence correction (submission qjc6vb): Ignatov's n=6 value 24 is for a stronger condition forbidding intersections of any number of members; it is **not** M(6)=27. Wording below describing Ignatov as having found the largest intersection-free family for n=6 / M(6)=27 not being new is corrected accordingly. This correction supersedes any contrary novelty, priority, sharpness or wording claim anywhere below in this package. Signed: David Balsa <davidbp87@gmail.com>. Consent to publish: yes. AI disclosure: prepared with Muse Spark 1.3; David Balsa did not personally check this work. No peer review. Finite partial result only — not a complete solution and not prize-eligible.
+
+
 **Problem and status.** Erdős #447: how large can a family F of subsets of
 [n] be with no three distinct A,B,C in F satisfying A union B = C
 ("union-free")? Erdős asked whether |F| = o(2^n), perhaps
@@ -45,9 +48,7 @@ the definition and rejects mutated families (negative controls).
 
 ## Prior work / novelty (dated searches, 2026-12-26)
 
-Kleitman solved the asymptotic. Ignatov (arXiv:2209.12256) found the
-largest intersection-free family size for n=6 (dual to union-free), so
-M(6)=27 is **not** claimed as new, and gave a conjecture/lower bound for
+Kleitman solved the asymptotic. Ignatov (arXiv:2209.12256) found the n=6 value 24 for a stronger condition forbidding intersections of any number of members; that is not M(6)=27, and gave a conjecture/lower bound for
 n=7. Loo (arXiv:1511.00170) studies the stronger notion (no member is a
 union of any number of others, nonempty sets) — different function.
 erdosproblemaday.com/problem/447: "NOBODY HAS SENT US AN ATTEMPT YET".

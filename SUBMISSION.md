@@ -1,5 +1,8 @@
 Subject: Erdős #447 — exact M(n)=2,3,5,9,16,27,48 for n<=7; M(8)>=86, M(9)>=143, M(10)>=271 (partial, finite)
 
+> **Correction / citation update (2026-12-26).** Sentence correction (submission qjc6vb): Ignatov's n=6 value 24 is for a stronger condition forbidding intersections of any number of members; it is **not** M(6)=27. Wording below describing Ignatov as having found the largest intersection-free family for n=6 / M(6)=27 not being new is corrected accordingly. This correction supersedes any contrary novelty, priority, sharpness or wording claim anywhere below in this package. Signed: David Balsa <davidbp87@gmail.com>. Consent to publish: yes. AI disclosure: prepared with Muse Spark 1.3; David Balsa did not personally check this work. No peer review. Finite partial result only — not a complete solution and not prize-eligible.
+
+
 PARTIAL (computational only): exact finite values for Erdős #447.
 The asymptotic problem (largest union-free family, no distinct
 A,B,C with A union B = C) was solved by Kleitman:
@@ -21,8 +24,7 @@ implementation: MILP (scipy/HiGHS) recomputes M(n), n<=6; CP-SAT
 found the n=7 witness (bound 53). Stdlib verify.py checks all
 families from the definition; negative controls pass.
 
-Prior work: Kleitman (asymptotic); Ignatov arXiv:2209.12256 already
-found n=6 (dual intersection-free), so M(6)=27 is not claimed new,
+Prior work: Kleitman (asymptotic); Ignatov arXiv:2209.12256 gives n=6 value 24 for a stronger condition forbidding intersections of any number of members, which is not M(6)=27,
 with a conjecture/lower bound for n=7; Loo arXiv:1511.00170 is the
 stronger any-number-of-sets notion. Novelty checks 2026-12-26:
 erdosproblemaday #447 page ("NOBODY HAS SENT US AN ATTEMPT YET");
